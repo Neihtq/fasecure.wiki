@@ -40,5 +40,6 @@ Please refer to [Filestructure](https://github.com/Neihtq/facesecure/wiki/Filest
 
 2. Execute the script with desired parameters, e.g.:
 ```sh
-python backend/face_recognition/train.py --num-epochs 2 --batch-size 256 --learning-rate 0.001 --train-data-dir <path to training data> --num-triplets 100000 --val-data-dir <path to validation data> --val-labels-dir <path to pairs.txt>
+$ cd backend
+$ python backend/face_recognition/train.py --num-epochs 2 --batch-size 256 --learning-rate 0.001 --train-data-dir <path to training data> --num-triplets 100000 --val-data-dir <path to validation data> --val-labels-dir <path to pairs.txt>
 ```
