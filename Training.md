@@ -27,25 +27,35 @@ Aaron_Peirsol
 
 1. The ```backend/face_recognition/train.py``` script will initiate the training. Following flags are available to setup the process:
 ```
---num-epochs: Number of epochs to train(default: 200)
+--num-epochs: Number of epochs to train (default: 200)
 
---batch-size: Batch Size for dataset (default: 220)
+--num-triplets: Number of triplets for training (default: 10000)
+
+--batch-size: Batch size (default: 256)
 
 --num-workers: Number of worker for DataLoader (default: 0)
 
---learning-rate: Learning Rate (default: 0.001)
+--learning-rate: Learning rate (default: 0.05)
 
 --margin: Margin for TripletLoss (default: 0.02)
 
---train-data-dir: Path to dataset (default: ```'./data/images/lfw_crop'```)
+--train-data-dir: Path to training data
 
---model-dir: Path where trained model should be save (default: ```./models/results```)
+--val-data-dir: Path to validation data
 
---weight-decay: Decay learning rate (default: 0)
+--val-labels-dir: Path to pairs.txt of validation data
+
+--model-dir: Path where model will be saved
+
+--optimizer: Optimizer Algorithm for learning (default: adam, can also choose adagrad)
+
+--weight-decay: Decay learning rate (default: 1e-5)
 
 --pretrained: Will load pretrained model, if set.
 
---load-last: Start training from last checkpoint, if set.
+--load-checkpoint: Path to checkpoint
+
+--num-workers: Number of workers for dataloader (default: amount of cpu core)
 ```
 
 2. Execute the script with desired parameters, e.g.:
