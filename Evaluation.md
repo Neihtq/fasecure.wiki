@@ -11,3 +11,5 @@ E.g. run:
 ```sh
 python backend/face_recognition/evaluate.py --model-dir <path to model> --eval-data <path to evaluation data>
 ```
+
+Please refer to [Filestructure](https://github.com/Neihtq/facesecure/wiki/Filestructure) for the filestructure of the evaluation data.
