@@ -1,6 +1,6 @@
 # Running Evaluation
 
-The script ```backend/face_recognition/evaluate.py''' evaluates the pipeline as well as the model:
+The script ```backend/face_recognition/evaluate.py``` evaluates the pipeline as well as the model:
 ```sh
 --model-dir: Path to model (default: backend/face_recognition/results/model/facesecure_model.pth)
 
