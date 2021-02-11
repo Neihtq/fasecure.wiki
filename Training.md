@@ -1,7 +1,7 @@
 # Training
 This wiki page explains how to train Facesecure's model based on ["FaceNet: A Unified Embedding for Face Recognition and Clustering"](https://arxiv.org/abs/1503.03832).
 
-Please refer to [Filestructure](https://github.com/Neihtq/facesecure/wiki/Filestructure) for the filestructure of the training data.
+Please refer to [this page](https://github.com/Neihtq/facesecure/wiki/Filestructure) for the filestructure of the training data.
 
 ## Running Training Loop
 
